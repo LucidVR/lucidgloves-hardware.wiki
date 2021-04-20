@@ -8,8 +8,8 @@ This configuration is stored inside of **lucidgloves-firmware.ino**.
   - `COMM_BTSERIAL` - Bluetooth Serial Communication (Not finished in driver yet)  
 * `LOOP_TIME` - The time to be elapsed between loops, how many ms between data sends  
 * `CALIBRATION_LOOPS` - The number of loops that should occur until the glove stops calibrating. Set to -1 to always calibrate.  
-* `SERIAL_BAUD_RATE` - The baud rate of the serial communication. Only used if COMMUNICATION == COMM_SERIAL  
-* `BTSERIAL_DEVICE_NAME` - The name of the Bluetooth device advertized. Only used if COMMUNICATION == COMM_BTSERIAL  
+* `SERIAL_BAUD_RATE` - The baud rate of the serial communication. Only used if COMMUNICATION is COMM_SERIAL  
+* `BTSERIAL_DEVICE_NAME` - The name of the Bluetooth device advertized. Only used if COMMUNICATION is COMM_BTSERIAL  
 
 **Pin Configuration**  
 `PIN_PINKY` - The analog pin to be set for the pinky finger potentiometer. Recommended for Nano: `A0`  
