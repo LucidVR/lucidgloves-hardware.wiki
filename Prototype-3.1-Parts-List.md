@@ -9,7 +9,7 @@ Currently, these are US links, but I will hopefully have UK/EU options later on.
 2. Arduino (1x per hand)
    - [Recommended Amazon Link](https://www.amazon.com/Emakefun-Arduino-Micro-ATmega328P-Micro-Controller/dp/B07QQJRLDG)
    - [Recommended Aliexpress Link](https://www.aliexpress.com/item/4000009207563.html?spm=a2g0o.productlist.0.0.33365756CO1YXK&algo_pvid=4e53f57d-5e6b-42e5-a47a-6876ac038309&algo_expid=4e53f57d-5e6b-42e5-a47a-6876ac038309-11&btsid=0b0a555816159122051332914eba81&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_)
-   - You may need a long USB cable to connect your arduino to your computer if you don't have one (Bluetooth not supported YET)
+   - You may need a long USB cable to connect your arduino to your computer if you don't have one
 
 3. Cheap retractable badge reels (for the rotary springs, 5x per hand)
    - [Recommended Amazon Link](https://www.amazon.com/Retractable-Badge-Reel-Holder-Clip/dp/B0732Z7T8W/ref=sxin_9?ascsubtag=amzn1.osa.173be14e-9bf6-4ba2-97d4-0f37ff613072.ATVPDKIKX0DER.en_US&creativeASIN=B0732Z7T8W&cv_ct_cx=badge+reel&cv_ct_id=amzn1.osa.173be14e-9bf6-4ba2-97d4-0f37ff613072.ATVPDKIKX0DER.en_US&cv_ct_pg=search&cv_ct_we=asin&cv_ct_wn=osp-single-source-earns-comm&dchild=1&keywords=badge+reel&linkCode=oas&pd_rd_i=B0732Z7T8W&pd_rd_r=ffeca9f1-2041-46d2-a991-3af4d3162356&pd_rd_w=87LwR&pd_rd_wg=NZa1G&pf_rd_p=35b32c02-1b41-4e49-9b89-0297af2446e1&pf_rd_r=1NR396D42MXP2AYDMQCN&qid=1615768823&sr=1-1-64f3a41a-73ca-403a-923c-8152c45485fe&tag=rgonsite-20)
