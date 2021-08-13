@@ -24,11 +24,11 @@ STL files for 3D printing are located in the hardware folder.
 
 The assembly **for each hand** is as follows:
 * Spool (5x)
-* Tensioner (5x)
+* Tensioner (5x) (green or WL)
 * Cover (5x)
-* Holder (5x)
-* GuideRing OR GuideNode(3.1) (2+ per finger, 1+ for thumb)
-* EndCap (1x per finger, can be substituted for smaller guide ring) 
+* Holder (5x) (Green or WL, elastic or rigid mount)
+* GuideNode(3.1) (2+ per finger, 1+ for thumb) (can substitute with rings from proto 3)
+* EndCap (1x per finger) 
 
 Recommended settings:
 * Infill: 10-20%, you can go higher if your layer adhesion needs it
@@ -38,7 +38,7 @@ Recommended settings:
 * Retraction settings: May differ between printers, 5mm on Ender 3 is fine
 
 
-Disclaimer: You WILL need to print multiple sizes of the EndCap and GuideRing to fit the size of your fingers. Resize these in your slicer. Alternatively, you could print them in TPU for more flexible sizing. I recommend resizing the EndCaps non-uniformly to squish them down to fit the oval shape of your fingers, this way they don't rotate around.
+Disclaimer: You WILL need to print multiple sizes of the EndCap g to fit the size of your fingers. Resize these in your slicer. Alternatively, you could print them in TPU for more flexible sizing. I recommend resizing the EndCaps non-uniformly to squish them down to fit the oval shape of your fingers, this way they don't rotate around.
 
 ![Different sized end caps](https://cdn.discordapp.com/attachments/822593475396632587/823344405712601149/unknown.png)
 
