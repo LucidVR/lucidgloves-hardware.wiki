@@ -5,7 +5,7 @@ These instructions are meant for FDM printers. This should apply to almost any F
 
 These parts are specifically designed to **not** need supports so do not turn on support structures unless you need to.  
 
-Before printing your parts make sure that you print the right ones for your hardware. WL Potentiometers and Green potentiometers are both supported.
+Before printing your parts make sure that you print the right ones for your hardware. WL Potentiometers and Green potentiometers are both supported.  
 ![Green Pots vs WL Pots](https://cdn.discordapp.com/attachments/785135646082990120/875850313578459176/unknown.png)  
 This will affect which Tensioner and which Holder part you will print.
 
