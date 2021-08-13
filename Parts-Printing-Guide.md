@@ -1,4 +1,4 @@
-This is a guide for 3D printing parts for the LucidVR glove prototype.  
+This is a guide for 3D printing parts for LucidGloves prototype 3.  
 These instructions are meant for FDM printers. This should apply to almost any FDM printer.  
 
 **Recommended Nozzle Diameter: 0.4**  
