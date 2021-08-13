@@ -4,7 +4,7 @@
 ***
 **Printing guides:**
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Parts-Printing-Guide)
-* Prototype 4 (WIP)
+* [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Printing-Guide)
 ***
 **Build Guides:**
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Building-Tutorial)
