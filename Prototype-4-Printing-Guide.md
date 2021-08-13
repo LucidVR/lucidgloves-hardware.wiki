@@ -44,4 +44,4 @@ Disclaimer: You WILL need to print multiple sizes of the EndCap and GuideRing to
 ![Different sized end caps](https://cdn.discordapp.com/attachments/822593475396632587/823344405712601149/unknown.png)
 
 If your bed is big and level enough, you may be able to print all the parts at once, but feel free to print them individually as well, you may get higher yield printing individually.  
-![All parts at once](https://cdn.discordapp.com/attachments/822593475396632587/823345988046946304/unknown.png)
+![All parts at once](https://cdn.discordapp.com/attachments/785135646082990120/875878026062204928/unknown.png)
