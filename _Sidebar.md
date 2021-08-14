@@ -11,5 +11,5 @@
 * Prototype 4 (WIP)
 ***
 **Wiring Diagrams:**
-* [Prototype 3/3.1](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Wiring-Diagram)
+* [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Wiring-Diagram)
 * Prototype 4 (WIP)
