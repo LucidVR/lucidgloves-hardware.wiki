@@ -16,7 +16,7 @@ The assembly **for each hand** is as follows:
 * Tensioner (5x)
 * Cover (5x)
 * Holder (5x)
-* GuideRing OR GuideNode(3.1) (2+ per finger, 1+ for thumb)
+* GuideRing OR GuideNode(3.1) (2+ per finger, 1+ for thumb | 9 Per hand, 8 without thumb)
 * EndCap (1x per finger, can be substituted for smaller guide ring) 
 
 Recommended settings:
