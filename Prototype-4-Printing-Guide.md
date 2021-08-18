@@ -16,7 +16,7 @@ Rigid Mount, which adds a new modular slide mount system.
 ![Rigid Mount](https://cdn.discordapp.com/attachments/785135646082990120/875859787257102417/unknown.png)
 ![Elastic Mounts](https://cdn.discordapp.com/attachments/785135646082990120/875864994686844998/unknown.png)
 
-All parts for prototype 3 are designed to be printed flat. Print them in the following orientations for the best finish:  
+All parts for prototype 4 are designed to be printed flat. Print them in the following orientations for the best finish:  
 
 ![Recommended orientations](https://cdn.discordapp.com/attachments/785135646082990120/875867269270495252/unknown.png)  
 
