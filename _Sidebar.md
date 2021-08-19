@@ -17,4 +17,4 @@
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Building-Tutorial)
 * Prototype 4 (WIP)
 ***
-[Firmware V2 Customization](https://github.com/LucidVR/lucidgloves/wiki/Firmware-V2-Customization)**
+**[Firmware V2 Customization](https://github.com/LucidVR/lucidgloves/wiki/Firmware-V2-Customization)**
