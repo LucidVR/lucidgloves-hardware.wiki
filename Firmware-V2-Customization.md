@@ -8,23 +8,25 @@ This configuration is stored inside of **lucidgloves-firmware.ino**.
   - `COMM_BTSERIAL` - Bluetooth Serial Communication (Not finished in driver yet)  
 * `LOOP_TIME` - The time to be elapsed between loops, how many ms between data sends  
 * `CALIBRATION_LOOPS` - The number of loops that should occur until the glove stops calibrating. Set to -1 to always calibrate.  
-* `SERIAL_BAUD_RATE` - The baud rate of the serial communication. Only used if COMMUNICATION is COMM_SERIAL  
-* `BTSERIAL_DEVICE_NAME` - The name of the Bluetooth device advertized. Only used if COMMUNICATION is COMM_BTSERIAL  
+* `SERIAL_BAUD_RATE` - The baud rate of the serial communication. Only used if `COMMUNICATION` is `COMM_SERIAL`  
+* `BTSERIAL_DEVICE_NAME` - The name of the Bluetooth device advertized. Only used if `COMMUNICATION` is `COMM_BTSERIAL`  
 
-**Pin Configuration**  
-`PIN_PINKY` - The analog pin to be set for the pinky finger potentiometer. Recommended for Nano: `A0`  
-`PIN_RING` - The analog pin to be set for the ring finger potentiometer. Recommended for Nano: `A1`  
-`PIN_MIDDLE` - The analog pin to be set for the middle finger potentiometer. Recommended for Nano: `A2`  
-`PIN_INDEX` - The analog pin to be set for the index finger potentiometer. Recommended for Nano: `A3`  
-`PIN_THUMB` - The analog pin to be set for the thumb potentiometer. Recommended for Nano: `A4`  
-`PIN_JOY_X` - The analog pin to be set for the joystick x-axis. Recommended for Nano: `A6`  
-`PIN_JOY_Y` - The analog pin to be set for the joystick y-axis. Recommended for Nano: `A7`  
-`PIN_JOY_BTN` - The GPIO pin to be set for the joystick click. Recommended for Nano: `7`  
-`PIN_A_BTN` - The GPIO pin to be set for the A button. Recommended for Nano: `8`  
-`PIN_B_BTN` - The GPIO pin to be set for the B button. Recommended for Nano: `9`  
-`PIN_TRIG_BTN` - The GPIO pin to be set for a trigger button. *Unused if using gestures.* Recommended for Nano: `10`    
-`PIN_GRAB_BTN` - The GPIO pin to be set for a grab button. *Unused if using gestures.* Recommended for Nano: `11`   
-`PIN_PNCH_BTN` - The GPIO pin to be set for a pinch button. *Unused if using gestures.* Recommended for Nano: `12`
+**Recommended Pin Configuration**  
+| #define | Description | Nano | ESP32 |
+|:--- |:--- |:---:|:---:|
+| `PIN_PINKY` | The analog pin to be set for the pinky finger potentiometer | `A0` | `36` |
+| `PIN_RING` | The analog pin to be set for the ring finger potentiometer | `A1` | `39` |
+| `PIN_MIDDLE` | The analog pin to be set for the middle finger potentiometer | `A2` | `34` |
+| `PIN_INDEX` | The analog pin to be set for the index finger potentiometer | `A3` | `35` |
+| `PIN_THUMB` | The analog pin to be set for the thumb potentiometer | `A4` | `32` |
+| `PIN_JOY_X` | The analog pin to be set for the joystick x-axis | `A6` | `33` |
+| `PIN_JOY_Y` | The analog pin to be set for the joystick y-axis | `A7` | `25` |
+| `PIN_JOY_BTN` | The GPIO pin to be set for the joystick click | `7` | `26` |
+| `PIN_A_BTN` | The GPIO pin to be set for the A button | `8` | `27` |
+| `PIN_B_BTN` | The GPIO pin to be set for the B button | `9` | `14` |
+| `PIN_TRIG_BTN` | The GPIO pin to be set for a trigger button. *Unused if using gestures* | `10` | `12` |
+| `PIN_GRAB_BTN` | The GPIO pin to be set for a grab button. *Unused if using gestures* | `11` | `13` |
+| `PIN_PNCH_BTN` | The GPIO pin to be set for a pinch button. *Unused if using gestures* | `12` | `23` |
 
 * `ANALOG_MAX` - The maximum analog value to be used. Depends on the ADC resolution.
   - Use `1023` for Arduino, `4095` for ESP32
@@ -36,6 +38,6 @@ This configuration is stored inside of **lucidgloves-firmware.ino**.
 
 * `JOYSTICK_BLANK` - Set this to true if you don't have a joystick plugged in. Set false if you have a joystick.
 * `JOY_FLIP_X` - Flip the x-axis values in the joystick
-* `JOY_FLIP_Y` - flip the y-axis values in the joystick
+* `JOY_FLIP_Y` - Flip the y-axis values in the joystick
 
 * `NO_THUMB` - If you have no thumb plugged in.
