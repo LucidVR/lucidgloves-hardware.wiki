@@ -8,8 +8,8 @@ In the most recent version of firmware, the order for fingers is as follows:
 | Middle Finger   | Required  | `A2`     | `34`      |
 | Pointer Finger  | Required  | `A3`     | `35`      |
 | Thumb           | Optional  | `A4`     | `32`      |
-| Joystick X Axis | Optional  | `A5`     | `33`      |
-| Joystick Y Axis | Optional  | `A6`     | `25`      |
+| Joystick X Axis | Optional  | `A6`     | `33`      |
+| Joystick Y Axis | Optional  | `A7`     | `25`      |
 | Joystick Click  | Optional  | `D7`     | `26`      |
 | Button 1        | Optional  | `D8`     | `27`      |
 | Button 2        | Optional  | `D9`     | `14`      |
