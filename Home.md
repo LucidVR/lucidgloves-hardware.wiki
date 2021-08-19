@@ -8,10 +8,12 @@ Welcome to the lucidgloves-hardware wiki!
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Printing-Guide)
 * [Prototype 4](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Printing-Guide)
 
+**Wiring Diagrams:**
+* [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Wiring-Diagram)
+* Prototype 4 (WIP)
+
 **[Build Guides:](https://github.com/LucidVR/lucidgloves/wiki/Build-Guides)**
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Building-Tutorial)
 * Prototype 4 (WIP)
 
-**Wiring Diagrams:**
-* [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Wiring-Diagram)
-* Prototype 4 (WIP)
+**[Firmware Customization V2](https://github.com/LucidVR/lucidgloves/wiki/Firmware-V2-Customization)**
