@@ -43,7 +43,7 @@ This configuration is stored inside of **lucidgloves-firmware.ino**.
 * `NO_THUMB` - If you have no thumb plugged in.
 
 
-#### Adding Required ESP-32 Libraries
+**Adding Required ESP-32 Libraries**
 If you are using ESP-32 Dev Boards, which is required if you want to use Bluetooth Serial to connect your gloves wirelessly, requires you to install additional packages to your Arduino IDE. Below is a procedure for doing so.
 
 1. Go to File > Preferences in your Arduino IDE
