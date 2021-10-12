@@ -51,7 +51,7 @@ Using ESP-32 Dev Boards, which are required if you want to use Bluetooth Serial 
 2. In the "Additional Board Manager URLs" field, enter this link: https://dl.espressif.com/dl/package_esp32_index.json and click the OK button
 3. Go to Tools > Board > Boards Manager
 4. Search "esp32" and install the "ESP32 by Espressif Systems" package.
-5. Select your ESP32 board from Tools > Board
+5. Select your ESP32 board from Tools > Board  (Use ESP32 Dev Module if you are unsure)
 
 **Adding ESP32Servo library for haptic servo control**
 1. Go to Tools > Manage Libraries in Arduino IDE
