@@ -52,10 +52,10 @@ Using ESP-32 Dev Boards, which are required if you want to use Bluetooth Serial 
 3. Go to Tools > Board > Boards Manager
 4. Search "esp32" and install the "ESP32 by Espressif Systems" package.
 5. Select your ESP32 board from Tools > Board
-6. Download the ESP32 Arduino Servo Library from this link: https://github.com/RoboticsBrno/ESP32-Arduino-Servo-Library/archive/master.zip
-7. Unzip the downloaded folder
-8. Rename the folder from ESP32-Arduino-Servo-Library-Master to ESP32_Arduino_Servo_Library
-9. Move the ESP32_Arduino_Servo_Library folder to your Arduino IDE installation libraries folder
-10. Restart your IDE
+
+**Adding ESP32Servo library for haptic servo control**
+1. Go to Tools > Manage Libraries in Arduino IDE
+2. Search for ESP32Servo in the search bar
+3. Find the ESP32Servo library authored by Kevin Harrington, click 'More info...' and then Install
 
 All of your packages should be installed and ready to go.
