@@ -5,7 +5,7 @@ This configuration is stored inside of **lucidgloves-firmware.ino**.
 * `DEBUG_LED` - The pin on the board to be used for LED debugging.  
 * `COMMUNICATION` - Set this to your preferred communication protocol.  
   - `COMM_SERIAL` - USB Serial Communication  
-  - `COMM_BTSERIAL` - Bluetooth Serial Communication (Not finished in driver yet)  
+  - `COMM_BTSERIAL` - Bluetooth Serial Communication  
 * `LOOP_TIME` - The time to be elapsed between loops, how many ms between data sends  
 * `CALIBRATION_LOOPS` - The number of loops that should occur until the glove stops calibrating. Set to -1 to always calibrate.  
 * `SERIAL_BAUD_RATE` - The baud rate of the serial communication. Only used if `COMMUNICATION` is `COMM_SERIAL`  
