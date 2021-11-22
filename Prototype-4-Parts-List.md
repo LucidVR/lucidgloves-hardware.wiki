@@ -7,7 +7,7 @@ Currently, these are US links, but I will hopefully have UK/EU options later on.
    - WL (brass) potentiometers:
      - [Recommended Amazon Link](https://www.amazon.com/gp/product/B07VQTFFGC) 
      - [Recommended Aliexpress Link](https://www.aliexpress.com/item/32869141485.html)
-   - Green Potentiometers:
+   - Green Potentiometers (Smaller and more durable):
      - [Recommended Amazon Link](https://www.amazon.com/TWTADE-Amplifier-Potentiometers-Knurled-RK097N-3-10K/dp/B07XQ1Q9RN/ref=sr_1_4)
      - [Recommended Aliexpress Link (10K Ohm)](https://www.aliexpress.com/item/33011428749.html)
 
