@@ -5,7 +5,7 @@ Firmware Pinouts. Trigger and Calibration are shared by default on ESP32.
 | Ring Finger     | Required  | `A1`     | `39`      |
 | Middle Finger   | Required  | `A2`     | `34`      |
 | Pointer Finger  | Required  | `A3`     | `35`      |
-| Thumb           | Optional  | `A4`     | `32`      |
+| Thumb           | Required  | `A4`     | `32`      |
 | Joystick X Axis | Optional  | `A6`     | `33`      |
 | Joystick Y Axis | Optional  | `A7`     | `25`      |
 | Joystick Click  | Optional  | `7`     | `26`      |
@@ -14,7 +14,7 @@ Firmware Pinouts. Trigger and Calibration are shared by default on ESP32.
 | Trigger         | Optional  | `10`    | `12`      |
 | Grab            | Optional  | `11`    | `13`      |
 | Pinch           | Optional  | `12`    | `23`      |
-| Calibration     | Optional  | `13`    | `12`      |
+| Calibration     | Required  | `13`    | `12`      |
 | Pinky Motor     | Optional  | `2`     | `5`       |
 | Ring Motor      | Optional  | `3`     | `18`      |
 | Middle Motor    | Optional  | `4`     | `19`      |
