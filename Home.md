@@ -10,7 +10,7 @@ Welcome to the lucidgloves-hardware wiki!
 
 **Wiring Diagrams:**
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Wiring-Diagram)
-* Prototype 4 (WIP)
+* [Prototype 4](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Wiring-Diagram)
 
 **[Build Guides:](https://github.com/LucidVR/lucidgloves/wiki/Build-Guides)**
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Building-Tutorial)
