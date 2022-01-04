@@ -57,3 +57,6 @@ Currently, these are US links, but I will hopefully have UK/EU options later on.
    - Ideally 5v 2+ amps
    - This can be anything from a phone charger brick, to a USB battery, or even 4x AA batteries.
    - If you are using bluetooth you may want to invest in a separate clean source of power for the ESP32 to prevent brownouts.
+   - [A Personal Favorite Choice](https://www.amazon.com/dp/B094G1GL8T/ref=cm_sw_r_cp_api_glt_fabc_DW1G0CYTDMAXEMEMPS3Y?_encoding=UTF8&psc=1) (Pack of 2)
+
+10. If using the rigid mount, a nice squishy sheet of foam
