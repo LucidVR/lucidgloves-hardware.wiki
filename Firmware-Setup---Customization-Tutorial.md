@@ -1,3 +1,7 @@
+### Setup ###
+**The setup of how to flash the firmware onto your ESP32/Arduino is described in the Prototype 3.1 Tutorial** (Also applies to Prototype 4).  
+You can see it here: https://youtu.be/Qj4hqRKiy8g?t=543
+
 This is how to customize the configuration for the firmware to work with different boards, glove configs, etc.
 
 This configuration is stored inside of **lucidgloves-firmware.ino**.
