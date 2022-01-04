@@ -40,8 +40,8 @@ Currently, these are US links, but I will hopefully have UK/EU options later on.
 5. Glove material of your choice.
    - Recommended: Nylon Inspection Gloves (more flexy), Cycling/Golf gloves (stronger, easier to put on)
 
-6. Something to mount the controller/tracker on your hand
-   - Elastic works well for oculus controllers, I will be making some 3d printed mounts eventually
+6. Mounting material
+   - Velcro strap for the rigid mount (could add elastic as well), or elastic only
 
 7. Wiring/Connectors/Breadboards as needed.
    - I recommend crimping/using JST connectors, 5 pin JST-XH 2.54mm fit great on the potentiometers.
