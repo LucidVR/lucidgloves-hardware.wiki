@@ -52,3 +52,8 @@ Currently, these are US links, but I will hopefully have UK/EU options later on.
    - This makes the pots feel 10x smoother. 
    - WD-40 is flammable so spray at your own risk.
    - Potential alternatives: (UNTESTED) Deoxit, Triflow
+
+9. A source of power for the servos
+   - Ideally 5v 2+ amps
+   - This can be anything from a phone charger brick, to a USB battery, or even 4x AA batteries.
+   - If you are using bluetooth you may want to invest in a separate clean source of power for the ESP32 to prevent brownouts.
