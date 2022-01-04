@@ -33,4 +33,11 @@ Once you're done with that, your glove should be functional.
 Now all you need to do is install and configure the [**OpenGloves** driver](https://store.steampowered.com/app/1574050/OpenGloves/) to use it in VR.
 
 
+### Additional Support ###
+You can get great support on any issues in our [Discord Server](https://discord.gg/lucidvr).
+
+Other great resources:  
+[Matthew Favela's Docs](https://docs.google.com/document/d/1GYdFHsndqlZixwKyvMamwRQ3CRrlEyJ44fRcPAn7W8o/edit)  
+[TheMysticle's Video](https://www.youtube.com/watch?v=1ZJNX8JCDOc)
+
 
