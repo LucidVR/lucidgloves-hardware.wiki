@@ -1,3 +1,6 @@
+**Basic information on wiring is also included in the Prototype 3.1 Tutorial.**  
+See it here: https://www.youtube.com/watch?v=Qj4hqRKiy8g&t=148s
+
 In the most recent version of firmware, the order for fingers is as follows: 
 (Corresponding from the pin of the Arduino/ESP32 to the center pin of the potentiometer)
 
