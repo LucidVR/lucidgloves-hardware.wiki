@@ -1,4 +1,4 @@
-**[Home](https://github.com/LucidVR/lucidgloves/wiki)**
+**[Getting Started](https://github.com/LucidVR/lucidgloves/wiki)**
 ****
 **[Parts Lists:](https://github.com/LucidVR/lucidgloves/wiki/Parts-Lists)**
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3.1-Parts-List)
