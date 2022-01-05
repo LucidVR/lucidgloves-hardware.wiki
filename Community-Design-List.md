@@ -1,7 +1,7 @@
 **This list contains links to VR Glove designs made by others in the community!**  
 Most, if not all of these are also using the [OpenGloves driver](https://github.com/lucidvr/opengloves-driver) for compatibility with SteamVR.
 
-Feel free to add or suggest more according to this format: "**LucidGloves** by [Lucas VRTech](https://github.com/lucas-vrtech) | [Repo](https://github.com/LucidVR/lucidgloves) - [Docs](https://github.com/LucidVR/lucidgloves/wiki)"
+Feel free to add or suggest more according to this format: "**LucidGloves** by [Lucas VRTech](https://github.com/lucas-vrtech) | [Repo](https://github.com/LucidVR/lucidgloves) - [Docs](https://github.com/LucidVR/lucidgloves/wiki) | (Rotary pots, Force feedback)"
 
 
 ***
