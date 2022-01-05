@@ -7,4 +7,4 @@ Feel free to add or suggest more according to this format: "**LucidGloves** by [
 ***
 
 
-* **Fngrs** by [Danwillm](https://github.com/danwillm) | [Repo](https://github.com/danwillm/Fngrs) - [Docs](https://github.com/danwillm/Fngrs/wiki)  
+* **Fngrs** by [Danwillm](https://github.com/danwillm) | [Repo](https://github.com/danwillm/Fngrs) - [Docs](https://github.com/danwillm/Fngrs/wiki) (Linear Pots)  
