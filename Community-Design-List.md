@@ -8,3 +8,4 @@ Feel free to add or suggest more according to this format: "**LucidGloves** by [
 
 
 * **Fngrs** by [Danwillm](https://github.com/danwillm) | [Repo](https://github.com/danwillm/Fngrs) - [Docs](https://github.com/danwillm/Fngrs/wiki) (Linear Pots)  
+* **NeuroGloves** by [PerlinWarp](https://github.com/perlinwarp) | [Repo](https://github.com/PerlinWarp/NeuroGloves) - [Docs](https://github.com/PerlinWarp/pyomyo/wiki/Getting-started) (EMG + AI)  
