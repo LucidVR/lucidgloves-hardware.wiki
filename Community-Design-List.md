@@ -1,0 +1,10 @@
+**This list contains links to VR Glove designs made by others in the community!**  
+Most, if not all of these are also using the OpenGloves driver.
+
+Feel free to add or suggest more according to this format: "**LucidGloves** by [Lucas VRTech](https://github.com/lucas-vrtech) | [Repo](https://github.com/LucidVR/lucidgloves) - [Docs](https://github.com/LucidVR/lucidgloves/wiki)"
+
+
+***
+
+
+* **Fngrs** by [Danwillm](https://github.com/danwillm) | [Repo](https://github.com/danwillm/Fngrs) - [Docs](https://github.com/danwillm/Fngrs/wiki)  
