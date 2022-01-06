@@ -1,3 +1,5 @@
+# Gloves
+
 **This list contains links to VR Glove designs made by others in the community!**  
 Most, if not all of these are also using the [OpenGloves driver](https://github.com/lucidvr/opengloves-driver) for compatibility with SteamVR.
 
@@ -9,3 +11,16 @@ Feel free to add or suggest more according to this format: "**LucidGloves** by [
 
 * **Fngrs** by [Danwillm](https://github.com/danwillm) | [Repo](https://github.com/danwillm/Fngrs) - [Docs](https://github.com/danwillm/Fngrs/wiki) (Linear Pots)  
 * **NeuroGloves** by [PerlinWarp](https://github.com/perlinwarp) | [Repo](https://github.com/PerlinWarp/NeuroGloves) - [Docs](https://github.com/PerlinWarp/pyomyo/wiki/Getting-started) (EMG + AI)  
+
+<!-- Add Your Designs here !-->
+
+# Mounts/Holders
+
+**This list contains links to extra parts for the Gloves made by the community!**
+
+Feel free to add your own designs to this list below according to this format:   
+`**<Design Name>** - <What it is (i.e. battery holder)> by <Username> | <Link to files>`
+
+***
+
+<!-- Add Your Designs here !-->
