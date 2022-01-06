@@ -18,7 +18,7 @@ There are people that may be able to send parts or alternative designs that don'
 ### Assembling ###
 Next, you can build the glove. Here's how:  
 [For **Prototype 3**](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Building-Tutorial)  
-For **Prototype 4**  
+[For **Prototype 4**](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Building-Tutorial)
 
 ### Wiring ###
 Next, you'll have to wire up the electronics. Here's how to do that:  
