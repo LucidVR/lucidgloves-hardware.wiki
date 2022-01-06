@@ -14,9 +14,9 @@ Feel free to add or suggest more according to this format: "**LucidGloves** by [
 
 <!-- Add Your Designs here !-->
 
-# Mounts/Holders
+# Accessories
 
-**This list contains links to extra parts for the Gloves made by the community!**
+**This list contains links to extra parts for LucidGloves made by the community!**
 
 Feel free to add your own designs to this list below according to this format:   
 `**<Design Name>** - <What it is (i.e. battery holder)> by <Username> | <Link to files>`
