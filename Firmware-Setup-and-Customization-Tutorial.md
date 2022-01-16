@@ -49,7 +49,16 @@ This configuration is stored inside of **lucidgloves-firmware.ino**.
 
 **Adding Required ESP-32 Libraries**
 
-Using ESP-32 Dev Boards, which are required if you want to use Bluetooth Serial to connect your gloves wirelessly, requires you to install additional packages to your Arduino IDE. Below is a procedure for doing so.
+Using ESP-32 Dev Boards, which are required if you want to use Bluetooth Serial to connect your gloves wirelessly, requires you to install additional packages to your Arduino IDE and a specific driver. Below is the procedure for doing so.
+
+Most boards use the Silabs CP210x USB to UART chip, for which you have to install the driver:
+
+1. Go to [Silicon Labs' official driver download page](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
+2. Go to the downloads section and download the "CP210x Windows Drivers" (fourth in the list).
+3. Extract the .zip and run `CP210xVCPInstaller_x64.exe`.
+4. Your ESP32 should now show up in your devices manager under ports as `Silicon Labs CP210x USB to UART Bridge (COM<number>)`. This is the port you should select in your IDE. If it doesn't show up, make sure you are using a data capable USB cable.
+
+Adding the ESP32 package to your Arduino IDE:
 
 1. Go to File > Preferences in your Arduino IDE
 2. In the "Additional Board Manager URLs" field, enter this link: https://dl.espressif.com/dl/package_esp32_index.json and click the OK button
