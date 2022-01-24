@@ -1,6 +1,8 @@
 These are the parts you will need for prototype 4 with recommended links to buy (make sure you get the right ones)  
 Currently, these are US links, but I will hopefully have UK/EU options later on.
 
+**Keep in mind that prices for these parts change a lot, and some of these links are higher quantity, so if you want to reach the $60/pair mark you may need to shop around.**
+
 1. b10k ohm Potentiometer (5x per hand)  
    - You will also need the nuts that are included with the potentiometers. 
    - Green or WL potentiometers are supported.
@@ -14,7 +16,7 @@ Currently, these are US links, but I will hopefully have UK/EU options later on.
 2. 9g servo motors for haptics(5x per hand)
    - Make sure they are 180-degree range.
    - MG90S servos are recommended for higher durability
-     - [Recommended Amazon Link](https://www.amazon.com/Compatible-Raspberry-Project-Helicopter-Airplane/dp/B0925V3X2S/ref=sr_1_1)
+     - [Recommended Amazon Link](https://www.amazon.com/RGBZONE-Geared-Helicopter-Airplane-Controls/dp/B07R3ZYQLC/ref=sr_1_11?crid=1V8YVESJQ17JZ&keywords=mg90s&qid=1643044117&sprefix=mg90s%2Caps%2C49&sr=8-11)
    - SG90 servos can also be used as a cheaper alternative
      - [Recommended Amazon Link](https://www.amazon.com/JOS-Walking-Helicopter-Airplane-Control/dp/B089K64FZX/ref=sr_1_13)
      - [Recommended Aliexpress Link](https://www.aliexpress.com/item/1005001959789801.html)
