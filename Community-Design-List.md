@@ -12,6 +12,7 @@ Feel free to add or suggest more according to this format: "**LucidGloves** by [
 * **Fngrs** by [Danwillm](https://github.com/danwillm) | [Repo](https://github.com/danwillm/Fngrs) - [Docs](https://github.com/danwillm/Fngrs/wiki) (Linear Pots)  
 * **NeuroGloves** by [PerlinWarp](https://github.com/perlinwarp) | [Repo](https://github.com/PerlinWarp/NeuroGloves) - [Docs](https://github.com/PerlinWarp/pyomyo/wiki/Getting-started) (EMG + AI)  
 * **ZipLine** by [Val's](https://github.com/Valsvirtuals) | [Repo](https://github.com/Valsvirtuals/ZipLine) - [Docs](https://github.com/Valsvirtuals/ZipLine/wiki) (Zip ties + rotary Pots)  
+* **FlexiaGloves** by [Exia](https://github.com/JohnRThomas/FlexiaGloves) | [Repo](https://github.com/JohnRThomas/FlexiaGloves) (Flex Sensors + Force Feedback)
 
 <!-- Add Your Designs here !-->
 
