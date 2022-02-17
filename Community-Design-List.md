@@ -13,7 +13,7 @@ Feel free to add or suggest more according to this format: "**LucidGloves** by [
 * **NeuroGloves** by [PerlinWarp](https://github.com/perlinwarp) | [Repo](https://github.com/PerlinWarp/NeuroGloves) - [Docs](https://github.com/PerlinWarp/pyomyo/wiki/Getting-started) (EMG + AI)  
 * **ZipLine** by [Val's](https://github.com/Valsvirtuals) | [Repo](https://github.com/Valsvirtuals/ZipLine) - [Docs](https://github.com/Valsvirtuals/ZipLine/wiki) (Zip ties + rotary Pots)  
 * **FlexiaGloves** by [Exia](https://github.com/JohnRThomas/FlexiaGloves) | [Repo](https://github.com/JohnRThomas/FlexiaGloves) (Flex Sensors + Force Feedback)
-**<Reverb G2 controller mount>** by <0611zman> | <https://www.thingiverse.com/thing:5251115>
+
 
 <!-- Add Your Designs here !-->
 
