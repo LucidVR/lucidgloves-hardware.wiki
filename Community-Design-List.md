@@ -14,6 +14,7 @@ Feel free to add or suggest more according to this format: "**LucidGloves** by [
 * **ZipLine** by [Val's](https://github.com/Valsvirtuals) | [Repo](https://github.com/Valsvirtuals/ZipLine) - [Docs](https://github.com/Valsvirtuals/ZipLine/wiki) (Zip ties + rotary Pots)  
 * **ProtoGlove** by [Val's](https://github.com/Valsvirtuals) | [Repo](https://github.com/Valsvirtuals/ProtoGlove) - [Docs](https://github.com/Valsvirtuals/ProtoGlove/wiki) (Modular Hardware Prototyping Platform)  
 * **FlexiaGloves** by [Exia](https://github.com/JohnRThomas/FlexiaGloves) | [Repo](https://github.com/JohnRThomas/FlexiaGloves) (Flex Sensors + Force Feedback)
+* **LucidVR-EasyPrint** by [InconsolableCellist](https://github.com/InconsolableCellist) | [Repo](https://github.com/InconsolableCellist/LucidVR-EasyPrint) (LucidVR-compatible designs that are easier to print)
 
 
 <!-- Add Your Designs here !-->
