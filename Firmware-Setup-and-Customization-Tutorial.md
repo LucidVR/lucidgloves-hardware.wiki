@@ -1,4 +1,4 @@
-### Setup ###
+### Setup ### 
 **The setup of how to flash the firmware onto your ESP32/Arduino is described in the Prototype 3.1 Tutorial** (Also applies to Prototype 4).  
 You can see it here: https://youtu.be/Qj4hqRKiy8g?t=543
 
@@ -47,7 +47,7 @@ This configuration is stored inside of **lucidgloves-firmware.ino**.
 * `NO_THUMB` - If you have no thumb plugged in.
 
 
-**Adding Required ESP-32 Libraries**
+### Adding Required ESP-32 Libraries ###
 
 Using ESP-32 Dev Boards, which are required if you want to use Bluetooth Serial to connect your gloves wirelessly, requires you to install additional packages to your Arduino IDE and a specific driver. Below is the procedure for doing so.
 
