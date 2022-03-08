@@ -29,3 +29,5 @@ Feel free to add your own designs to this list below according to this format:
 ***
 
 <!-- Add Your Designs here !-->
+
+**VIVE MOUNT FOR LUCIDVR GLOVES** - A fully 3D printed mount for using the HTC Vive wands with the V4 Rigid Mount, by [prettymuchnow](https://www.thingiverse.com/prettymuchnow/) | [Thingiverse](https://www.thingiverse.com/thing:4965208)
