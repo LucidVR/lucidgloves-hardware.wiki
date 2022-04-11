@@ -1,5 +1,3 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
-
 # Getting Started #
 So you want to have yourself a pair of working VR Haptic Gloves?  
 Here's what you'll need to do.  
