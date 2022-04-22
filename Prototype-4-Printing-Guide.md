@@ -7,7 +7,7 @@ Before printing, take a moment to look at the different potentiometers and mount
 ![Green Pots vs WL Pots](https://cdn.discordapp.com/attachments/785135646082990120/875850313578459176/unknown.png)  
 Both green potentiometers and WL potentiometers are supported. Since they are different sizes, different Tensioner and PotHolder parts are needed.
 
-The the mounting system used is also a factor in what PotHolder is used. There are two options for mounting:  
+The mounting system used is also a factor in what PotHolder is used. There are two options for mounting:  
 * Rigid Mount, which adds a new 3d printed, slide mounting system **(Recommended)**
 * Legacy Mounting, which uses elastic bands like prototype 3 
 
