@@ -35,4 +35,8 @@ Feel free to add your own designs to this list below according to this format:
 
 **LucidVR Joystick Holder** - A holder for a joystick and two button, designed to be used by the thumb, by [TooSmoo](https://www.thingiverse.com/TooSmoo) | [Thingiverse](https://www.thingiverse.com/thing:5206320)
 
+**ESP32 30 pins board wrist holder** - Requires velcro straps, by [Lorenzo](https://thangs.com/designer/MrLawr3nce) | [Thangs](https://thangs.com/mythangs/file/67286?source=mythangs)
+
 **Base for arduino button** - Base to hold in wires and the most common arduino button, by [Lorenzo](https://thangs.com/designer/MrLawr3nce) | [Thangs](https://thangs.com/mythangs/file/67284)
+
+**Ring holder for joystick** - Screw tour joystick! ...literally, by [Lorenzo](https://thangs.com/designer/MrLawr3nce) | [Thangs](https://thangs.com/mythangs/file/67285)
