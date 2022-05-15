@@ -39,4 +39,4 @@ Feel free to add your own designs to this list below according to this format:
 
 **Base for arduino button** - Base to hold in wires and the most common arduino button, by [Lorenzo](https://thangs.com/designer/MrLawr3nce) | [Thangs](https://thangs.com/mythangs/file/67284)
 
-**Ring holder for joystick** - Screw tour joystick! ...literally, by [Lorenzo](https://thangs.com/designer/MrLawr3nce) | [Thangs](https://thangs.com/mythangs/file/67285)
+**Ring holder for joystick** - Screw your joystick! ...literally, by [Lorenzo](https://thangs.com/designer/MrLawr3nce) | [Thangs](https://thangs.com/mythangs/file/67285)
