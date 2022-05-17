@@ -25,11 +25,10 @@ Feel free to add or suggest more according to this format: "**LucidGloves** by [
 **This list contains links to extra parts for LucidGloves made by the community!**
 
 Feel free to add your own designs to this list below according to this format:   
-`**<Design Name>** - <What it is (i.e. battery holder)> by <Username> | <Link to files>`
+`**<Design Name>** - <What it is (e.x. battery holder)> by <Username> | <Link to files>`
 
 ***
 
-<!-- Add Your Designs here !-->
 
 **VIVE MOUNT FOR LUCIDVR GLOVES** - A fully 3D printed mount for using the HTC Vive wands with the V4 Rigid Mount, by [prettymuchnow](https://www.thingiverse.com/prettymuchnow/) | [Thingiverse](https://www.thingiverse.com/thing:4965208)
 
@@ -40,3 +39,18 @@ Feel free to add your own designs to this list below according to this format:
 **Base for arduino button** - Base to hold in wires and the most common arduino button, by [Lorenzo](https://thangs.com/designer/MrLawr3nce) | [Thangs](https://thangs.com/mythangs/file/67284)
 
 **Ring holder for joystick** - Screw your joystick! ...literally, by [Lorenzo](https://thangs.com/designer/MrLawr3nce) | [Thangs](https://thangs.com/mythangs/file/67285)
+
+
+<!-- Add Your Designs here !-->
+
+# Firmware
+
+**This list contains links to custom Glove firmware made by the community!**
+
+Feel free to add your own firmware to this list below according to this format:   
+`**<Firmware Name>** - <What makes it unique (e.x. splay and multi-curl support)> by <Username> | <Link to files>`
+
+***
+
+
+<!-- Add Your Designs here !-->
