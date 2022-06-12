@@ -42,7 +42,7 @@ Feel free to add your own designs to this list below according to this format:
 
 
 <!-- Add Your Designs here !-->
-**BiggerPot_WLPotSlideHolder - WLPotSideHolder modified with looser tolerances, by [DrDream](https://www.thingiverse.com/davidmatheja) | [Thingiverse](https://www.thingiverse.com/thing:5408924)
+**BiggerPot_WLPotSlideHolder** - WLPotSideHolder modified with looser tolerances, by [DrDream](https://www.thingiverse.com/davidmatheja) | [Thingiverse](https://www.thingiverse.com/thing:5408924)
 
 
 # Firmware
