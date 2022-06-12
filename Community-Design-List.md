@@ -54,3 +54,4 @@ Feel free to add your own firmware to this list below according to this format:
 
 
 <!-- Add Your Designs here !-->
+* [OpenGloves-Firmware](https://github.com/JohnRThomas/OpenGloves-Firmware) by [Exia](https://github.com/JohnRThomas) | Configurable Glove FW that aims to be flexible and target many different hardware platforms
