@@ -2,6 +2,7 @@
 **The setup of how to flash the firmware onto your ESP32/Arduino is described in the Prototype 3.1 Tutorial** (Also applies to Prototype 4).  
 You can see it here: https://youtu.be/Qj4hqRKiy8g?t=543
 **Note: this video was made on an older version of the firmware which will display a legacy encoding scheme in the serial monitor (numbers seperated by `&`s). Newer versions of the firmware use alpha encoding (letters followed by a number, like `A2301B2391C3431D3313E1234`) and that's what you should be looking for.**
+
 This is how to customize the configuration for the firmware to work with different boards, glove configs, etc.
 
 This configuration is stored inside of **lucidgloves-firmware.ino**.
