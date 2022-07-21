@@ -35,10 +35,6 @@ The printed parts required **for each hand** are:
 8. EndCap (5x)
 	- Resize each EndCap to fit each finger
 
-Disclaimer: You WILL need to print multiple sizes of the EndCap to fit the size of your fingers. Resize these in your slicer. Alternatively, you could print them in TPU for more flexible sizing. I recommend resizing the EndCaps non-uniformly to squish them down to fit the oval shape of your fingers, this way they don't rotate around.
-
-![Different sized end caps](https://cdn.discordapp.com/attachments/822593475396632587/823344405712601149/unknown.png)
-
 ## Printing Tips
 Recommended printer settings:
 * Nozzle diameter: 0.4
@@ -49,6 +45,10 @@ Recommended printer settings:
   * Brims are acceptable
 * Shell thickness: 0.8mm (2 outlines)
 * Retraction settings: May differ between printers, 5mm on Ender 3 is fine
+
+Disclaimer: You WILL need to print multiple sizes of the EndCap to fit the size of your fingers. Resize these in your slicer. Alternatively, you could print them in TPU for more flexible sizing. I recommend resizing the EndCaps non-uniformly to squish them down to fit the oval shape of your fingers, this way they don't rotate around.
+
+![Different sized end caps](https://cdn.discordapp.com/attachments/822593475396632587/823344405712601149/unknown.png)
 
 All parts for prototype 4 are designed to be printed flat. Print them in the following orientations for the best finish:  
 
