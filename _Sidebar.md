@@ -8,7 +8,7 @@
 * [Prototype 4](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Printing-Guide)
 
 ***
-**Wiring Diagrams:**
+**[Wiring Diagrams:](https://github.com/LucidVR/lucidgloves/wiki/Wiring-Diagrams)**
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Wiring-Diagram)
 * [Prototype 4](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Wiring-Diagram)
 ***
