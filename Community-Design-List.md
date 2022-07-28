@@ -40,9 +40,9 @@ Feel free to add your own designs to this list below according to this format:
 
 **Ring holder for joystick** - Screw your joystick! ...literally, by [Lorenzo](https://thangs.com/designer/MrLawr3nce) | [Thangs](https://thangs.com/mythangs/file/67285)
 
-
-<!-- Add Your Designs here !-->
 **BiggerPot_WLPotSlideHolder** - WLPotSideHolder modified with looser tolerances, by [DrDream](https://www.thingiverse.com/davidmatheja) | [Thingiverse](https://www.thingiverse.com/thing:5408924)
+
+**WMR Controller Mount** - for mounting Windows Mixed Reality reference controller, by [Val's](https://github.com/Valsvirtuals) | [direct DL link](https://dl.dropboxusercontent.com/s/svzefsi0s02h8yv/WMR%20controller%20mount%20for%20LucidVR%20gloves%20by%20Val%27s.zip?dl=0*)
 
 
 # Firmware
