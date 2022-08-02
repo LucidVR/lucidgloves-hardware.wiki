@@ -13,7 +13,7 @@
       BB -- No -->BBA
       BBA[Enable the driver by going to steamvr settings > startup/shutdown > manage addons > enable opengloves]
       
-      BB -- Yes --> BBB
+      A -- Yes --> BBB
       BBB{Are the glove icons coloured or grey?}
       BBB -- Grey --> BBBA
       BBBA[Ensure that right communicaton method is selected in both driver and firwmare] --> BBBAA
