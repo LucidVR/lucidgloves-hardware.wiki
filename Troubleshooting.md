@@ -7,10 +7,8 @@
       B{Is OpenGloves Installed?}
       B -- No -->BA
       BA[Install OpenGloves from <a href='https://store.steampowered.com/app/1574050/OpenGloves/'>Steam</a>]
-      
-      B -- Yes -->BB
-      BB{Do glove icons appear in SteamVR?}
-      BB -- No -->BBA
+
+      B -- Yes -->BBA
       BBA[Enable the driver by going to steamvr settings > startup/shutdown > manage addons > enable opengloves]
       
       A -- Yes --> BBB
