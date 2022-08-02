@@ -20,4 +20,6 @@
 * [Firmware V2 Customization](https://github.com/LucidVR/lucidgloves/wiki/Firmware-Setup-and-Customization-Tutorial) 
 * [Firmware Troubleshooting Guide](https://github.com/LucidVR/lucidgloves/wiki/Firmware-Troubleshooting-Guide)
 ***
-**[Community Design List](https://github.com/LucidVR/lucidgloves/wiki/Community-Design-List)**
+**[Community Design List](https://github.com/LucidVR/lucidgloves/wiki/Community-Design-List)**  
+# 
+**[Troubleshooting](https://github.com/LucidVR/lucidgloves/wiki/Troubleshooting)**
