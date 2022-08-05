@@ -53,6 +53,8 @@ Feel free to add your own designs to this list below according to this format:
 
 * **BiggerPot_WLPotSlideHolder** - WLPotSideHolder modified with looser tolerances, by [DrDream](https://www.thingiverse.com/davidmatheja) | [Thingiverse](https://www.thingiverse.com/thing:5408924)
 
+* **BiggerPot_GreenPotSlideHolder** - GreenPotSlideHolder modified with looser tolerances between the servo head and the pot, an added cable clip on the back, and a larger cable management hole that fits a 3 pin JST male connector for easier daisy chaining, by [MercyMoon](https://github.com/SamDamDing) | [GitHub](https://github.com/SamDamDing/lucidgloves/blob/main/hardware/Prototype4.2/GreenPotSildeHolder_Proto4.2.stl)
+
 * **WMR Controller Mount** - for mounting Windows Mixed Reality reference controller, by [Val's](https://github.com/Valsvirtuals) | [direct DL link](https://dl.dropboxusercontent.com/s/svzefsi0s02h8yv/WMR%20controller%20mount%20for%20LucidVR%20gloves%20by%20Val%27s.zip?dl=0*)
 
 <!-- Add Your Designs here !-->
