@@ -1,6 +1,8 @@
 This is a guide for 3D printing parts for LucidGloves prototype 3.  
 These instructions are meant for FDM printers. This should apply to almost any FDM printer.  
 
+STL files for 3D printing are located in the [hardware folder](https://github.com/LucidVR/lucidgloves/tree/main/hardware). 
+
 **Recommended Nozzle Diameter: 0.4**  
 
 These parts are specifically designed to **not** need supports so do not turn on support structures unless you need to.  
