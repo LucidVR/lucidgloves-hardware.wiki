@@ -3,7 +3,7 @@ Currently, these are US links, but I will hopefully have UK/EU options later on.
 
 1. WL b10k ohm Potentiometer (5x per hand)  
    - You will also need the nuts that are included with the potentiometers. 
-   - [Recommended Amazon Link](https://www.amazon.com/gp/product/B07VQTFFGC?pf_rd_r=F0MZDSTAZFERZ666T7AA&pf_rd_p=5ae2c7f8-e0c6-4f35-9071-dc3240e894a8&pd_rd_r=61ce25e4-34a3-4b27-a90e-b88fc91d5198&pd_rd_w=cU1Qf&pd_rd_wg=XzT8r&ref_=pd_gw_unk) 
+   - [Recommended Amazon Link (Affiliate)](https://amzn.to/3cuNMPc) 
    - [Recommended Aliexpress Link](https://www.aliexpress.com/item/32869141485.html?spm=a2g0o.productlist.0.0.1e131d98aNkZGF&algo_pvid=ab8692d3-31e1-42e9-bfa3-2ac70f3d671e&algo_expid=ab8692d3-31e1-42e9-bfa3-2ac70f3d671e-1&btsid=0bb0622d16159118656186351e9446&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_)
 
 2. ESP32 Dev Board or Arduino (1x per hand)
