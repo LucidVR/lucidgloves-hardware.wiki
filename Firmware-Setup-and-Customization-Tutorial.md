@@ -62,7 +62,7 @@ Most boards use the Silabs CP210x USB to UART chip, for which you have to instal
 Adding the ESP32 package to your Arduino IDE:
 
 1. Go to File > Preferences in your Arduino IDE
-2. In the "Additional Board Manager URLs" field, enter this link: https://dl.espressif.com/dl/package_esp32_index.json and click the OK button
+2. In the "Additional Board Manager URLs" field, enter this link: https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json and click the OK button
 3. Go to Tools > Board > Boards Manager
 4. Search "esp32" and install the "ESP32 by Espressif Systems" package.
 5. Select your ESP32 board from Tools > Board  (Use ESP32 Dev Module if you are unsure)
