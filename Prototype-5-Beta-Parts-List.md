@@ -10,6 +10,7 @@ This is not a final, comprehensive parts list yet as proto 5 is still in a very 
 
 **10x15x4mm Bearings:** 2 per finger (splay model)  
 [Amazon Link](https://amzn.to/3XMJSE5)
+[Amazon Link #2](https://amzn.to/3ix7OeK)
 
 **Silicone Grips:** 1 per finger  
 [Amazon Link (Colored)](https://amzn.to/3VC2RQ8)  
