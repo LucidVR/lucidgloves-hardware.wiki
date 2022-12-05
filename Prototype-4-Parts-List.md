@@ -26,7 +26,7 @@ Currently, these are US links, but I will hopefully have UK/EU options later on.
    - ESP-WROOM-32
      - [Recommended Amazon Link](https://www.amazon.com/KeeYees-Development-Bluetooth-Microcontroller-ESP-WROOM-32/dp/B07QCP2451/ref=sr_1_5)
      - [Recommended Aliexpress Link](https://www.aliexpress.com/item/32864722159.html)
-   - ESP32-WROOM-32U (For external antenna)
+   - ESP32-WROOM-32U (Requires external antenna, but will have more reliable Bluetooth range)
      - [Recommended Amazon Link](https://www.amazon.com/Rakstore-ESP32-DevKitC-Development-WROOM-32U-ESP32-WROOM-32U/dp/B09BM1QW29/ref=sr_1_10)
      - [Recommended Aliexpress Link](https://www.aliexpress.com/item/32864722159.html)
    - Arduino Nano (No bluetooth)
