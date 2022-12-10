@@ -10,7 +10,7 @@ This is the bendy part that follows your finger, and also the one that will go t
 ![FingerRack](https://cdn.discordapp.com/attachments/970790735026728980/1050771748850774126/image.png)  
 
 **RigidMount: 1 per hand**  
-Attaches all the parts to your hand. This is another flexible part, but again you can just use PLA here.  
+Attaches all the parts to your hand. This is another flexible part, but again you can just use PLA here. There are two versions of the rigidMount included with p5 beta at launch, v3 and v4, with different controller mounting points. V3 is depicted here.  
 ![RigidMount](https://cdn.discordapp.com/attachments/970790735026728980/1050772260664909864/image.png) 
   
 **BearingRetainer: 1 per finger**  
@@ -18,7 +18,7 @@ Holds the bearings onto the RigidMount.
 ![Retainer](https://media.discordapp.net/attachments/970790735026728980/1050772686520983623/image.png)    
   
 **MagnetPinion: 1 per finger**  
-Print in the orientation shown, or upside down is fine too. You WILL need support structures, but only support touching buildplate.  
+Print in the orientation shown, or upside down is fine too. You WILL need support structures, but only support touching buildplate. If the sides of the part have holes in them in your slicer due to thin walls, this is not a problem and will do fine.  
 ![Pinion](https://cdn.discordapp.com/attachments/970790735026728980/1050775730641969182/image.png)
 
 **MountSpacer: 1 per hand (optional)**  
