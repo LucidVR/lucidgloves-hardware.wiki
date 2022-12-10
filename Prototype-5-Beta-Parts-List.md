@@ -26,7 +26,7 @@ This is not a final, comprehensive parts list yet as proto 5 is still in a very 
 
 ## Some parts carry over from Prototype 4.
 Make sure to buy these as well. Check the [Proto 4 Parts List](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Parts-List).  
-- **ESP32-WROOM-32(U)** (Arduinos not officially supported because dual core is required)    
+- **ESP32-WROOM-32(U)**  
 - **MG90S Servo Motors** (If using haptics)  
 - **A power source (i.e. battery) for the servos**
 - **Buttons and Joysticks**
