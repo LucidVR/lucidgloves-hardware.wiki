@@ -15,7 +15,7 @@ A caution about breadboards: if you use a breadboard in order to split up the 5V
 ![](https://media.discordapp.net/attachments/1014992969494974607/1051237762277310514/IMG_3368.jpg?width=526&height=702)
 
 ## 5-Pin Connector Technique
-In order to simplify the wiring for proto 5, we can make it so that instead of running 3 wires for every finger (9 wires per finger), we only have to wire 5 wires to each finger, by combining the power and ground for the sensors for each finger. This is also good for modularity because it means it's easy to switch out finger modules. I do this by terminating all of the sensor inputs to a 5-pin JST on the back of the sensorHousing. This is what the square recession on the back of the housing is there for.
+In order to simplify the wiring for proto 5, we can make it so that instead of running 3 wires for every sensor (9 wires per finger), we only have to wire 5 wires to each finger, by combining the power and ground for the sensors for each finger. This is also good for modularity because it means it's easy to switch out finger modules. I do this by terminating all of the sensor inputs to a 5-pin JST on the back of the sensorHousing. This is what the square recession on the back of the housing is there for.
 
 Here is how you would wire this:  
 ![](https://media.discordapp.net/attachments/1047996081910333621/1051235338607153182/IMG_0273.png?width=720&height=701)
