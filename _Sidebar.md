@@ -2,19 +2,23 @@
 **[Parts Lists:](https://github.com/LucidVR/lucidgloves/wiki/Parts-Lists)**
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3.1-Parts-List)
 * [Prototype 4](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Parts-List)
+* [Prototype 5 BETA](https://github.com/LucidVR/lucidgloves/wiki/Prototype-5-Beta-Parts-List)
 ***
 **[Printing guides:](https://github.com/LucidVR/lucidgloves/wiki/Parts-Printing-Guides)**
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Printing-Guide)
 * [Prototype 4](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Printing-Guide)
+* [Prototype 5 BETA](https://github.com/LucidVR/lucidgloves/wiki/Prototype-5-Beta-Printing-Guide)
 
 ***
 **[Wiring Diagrams:](https://github.com/LucidVR/lucidgloves/wiki/Wiring-Diagrams)**
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Wiring-Diagram)
 * [Prototype 4](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Wiring-Diagram)
+* [Prototype 5 BETA](https://github.com/LucidVR/lucidgloves/wiki/Prototype-5-Wiring-Guide)
 ***
 **[Build Guides:](https://github.com/LucidVR/lucidgloves/wiki/Build-Guides)**
 * [Prototype 3](https://github.com/LucidVR/lucidgloves/wiki/Prototype-3-Building-Tutorial)
 * [Prototype 4](https://github.com/LucidVR/lucidgloves/wiki/Prototype-4-Building-Tutorial)
+* [Prototype 5 BETA (WIP)]()
 ***
 **Firmware Guides:**
 * [Firmware V2 Customization](https://github.com/LucidVR/lucidgloves/wiki/Firmware-Setup-and-Customization-Tutorial) 
