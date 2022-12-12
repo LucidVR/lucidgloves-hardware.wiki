@@ -30,4 +30,6 @@ Also, using thinner IDE cable is a really good option for wiring this system. Lo
 With this technique, the wiring diagram simplifies to this:
 ![](https://media.discordapp.net/attachments/1047996081910333621/1051161117583491182/image.png)
 
+Wiring diagra mmade by minystreem with wires:
+![](https://drive.google.com/file/d/1OVqRvxr6jZX2_M9m4F7ylNKvycAuIFNd/view?usp=sharing)
 
