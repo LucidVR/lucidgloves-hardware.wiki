@@ -31,6 +31,6 @@ With this technique, the wiring diagram simplifies to this:
 ![](https://media.discordapp.net/attachments/1047996081910333621/1051161117583491182/image.png)
 
 Wiring diagram made by minystreem with wires:
-![](https://drive.google.com/file/d/1OVqRvxr6jZX2_M9m4F7ylNKvycAuIFNd)
+![](https://lh3.googleusercontent.com/gPKPpo8peLWydj5D1L7NNTRlEO-ZRg9uD1zg3OYvaG13MuiyTPrtTdQrwr_XMFI6a2s=w2400)
 
 
