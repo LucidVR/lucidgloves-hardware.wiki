@@ -61,6 +61,14 @@ Feel free to add your own designs to this list below according to this format:
 
 ***
 
+# PCB Designs
+
+**This list contains links to gerber PCB designs made by the community!**
+
+Feel free to add your own firmware to this list below according to this format:   
+`**<PCB Design Name>** - <What makes it unique (e.x. through hole or SMT, etc)> by <Username> | <Link to files>`
+
+***
 
 # Firmware
 
