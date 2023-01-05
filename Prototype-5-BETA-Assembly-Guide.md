@@ -18,7 +18,7 @@ Fit the servoRack into the corresponding slot in the sensorHousing.
 ![](https://media.discordapp.net/attachments/1014992969494974607/1054853649936953404/IMG_3483.jpg?width=935&height=701)
 
 ***
-FingerRack goes here, and gets trapped there by the sensorTop. 
+FingerRack goes here, and gets trapped there by the sensorTop.   
 ![](https://media.discordapp.net/attachments/1014992969494974607/1054853650389946418/IMG_3484.jpg?width=935&height=701)
 ![](https://cdn.discordapp.com/attachments/1014992969494974607/1054853651065229403/IMG_3486.jpg)
 
@@ -26,7 +26,7 @@ You may have some difficulties inserting the sensorTop into the sensorHousing if
 
 
 ***
-Put the servoGear on the servo (works best with MG90S servos), and screw it onto the two holes on the sensorHousing and the sensorTop.
+Put the servoGear on the servo (works best with MG90S servos), and screw it onto the two holes on the sensorHousing and the sensorTop.  
 ![](https://media.discordapp.net/attachments/1014992969494974607/1054853650717093898/IMG_3485.jpg?width=526&height=702)
 ![](https://media.discordapp.net/attachments/1014992969494974607/1054853651404963981/IMG_3487.jpg?width=526&height=702)
 
