@@ -1,5 +1,5 @@
 # How to Build Prototype 4
-Images are currently missing from this wiki as it is a WIP but they will be added piecewise.  
+**A VIDEO TUTORIAL IS NOW OUT FOR THIS https://www.youtube.com/watch?v=2yF-SJcg3zQ&t=75s**  
 ### Assembling the Spools
 The spool assembly process is virtually identical to prototype 3.1.   
 Refer to 3:51-5:52 in the [Prototype 3.1 Tutorial](https://youtu.be/Qj4hqRKiy8g?t=231).    
