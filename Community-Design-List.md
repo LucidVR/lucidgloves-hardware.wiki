@@ -68,6 +68,8 @@ Feel free to add your own designs to this list below according to this format:
 Feel free to add your own firmware to this list below according to this format:   
 `**<PCB Design Name>** - <What makes it unique (e.x. through hole or SMT, etc)> by <Username> | <Link to files>`
 
+**Proto 4 PCB** - Through Hole soldered with ESP board support and separate power for motors and controller. The Gerber should make both sides with a v score separating the 100mm*50mm broads. Fits on the cheapest cost size PCB from JLCPCB by PicoDev | http://tiny.cc/52g3vz
+
 ***
 
 # Firmware
