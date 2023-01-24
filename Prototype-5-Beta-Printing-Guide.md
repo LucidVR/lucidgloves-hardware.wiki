@@ -1,5 +1,7 @@
 **Here is how to print your parts for prototype 5! Here is a guide for each part.**
-Print in the orientation shown and with settings specified for the recommended results.
+Print in the orientation shown and with settings specified for the recommended results.  
+  
+_**Link to STLs**_: https://github.com/LucidVR/lucidgloves/tree/proto5/hardware/Prototype5_BETA
 
 
 ***
