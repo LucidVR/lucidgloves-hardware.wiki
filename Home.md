@@ -30,7 +30,7 @@ Next, you can flash the firmware onto your glove to make it work.
 [**Here's how to do that.**](https://github.com/LucidVR/lucidgloves/wiki/Firmware-Setup-and-Customization-Tutorial)
 
 Once you're done with that, your glove should be functional.
-Now all you need to do is install and configure the [**OpenGloves** driver](https://store.steampowered.com/app/1574050/OpenGloves/) to use it in VR.
+Now all you need to do is install and configure the [**OpenGloves** driver](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) to use it in VR.
 
 
 ### Additional Support ###
