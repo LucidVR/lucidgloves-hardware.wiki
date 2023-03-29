@@ -70,6 +70,8 @@ Feel free to add your own firmware to this list below according to this format:
 
 **Proto 4 PCB** - Through Hole soldered with ESP board support and separate power for motors and controller. The Gerber should make both sides with a v score separating the 100mm*50mm broads. Fits on the cheapest cost size PCB from JLCPCB by PicoDev | http://tiny.cc/52g3vz
 
+**V4 Gloves PCB V1 CMM** - Board is small 76ishmm by 88ishmm, very cheap to make on most websites, supports esp-wroom-32 boards that are currently linked in the parts list by Aquapupper | https://github.com/Aquapupper2112/V4-PCB
+
 ***
 
 # Firmware
