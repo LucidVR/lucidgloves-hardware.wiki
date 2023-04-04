@@ -24,6 +24,8 @@ Feel free to add or suggest more according to this format:
 
 * **LucidVR-EasyPrint** by [InconsolableCellist](https://github.com/InconsolableCellist) | [Repo](https://github.com/InconsolableCellist/LucidVR-EasyPrint) (LucidVR-compatible designs that are easier to print)  
 
+* **LucidGloves Fae Mod (Prototype 5)** by [Laura](https://github.com/codingcatgirl) | [Repo](https://github.com/codingcatgirl/lucidgloves-fae-mod) - [Docs](https://github.com/codingcatgirl/lucidgloves-fae-mod#instructions) | (flexible hand mount, improved wiring through PCBs, custom tracker/PCB mount and easier to print sensor housing for the wiring)
+
 <!-- Add Your Designs here !-->
 
 
@@ -71,6 +73,8 @@ Feel free to add your own firmware to this list below according to this format:
 **Proto 4 PCB** - Through Hole soldered with ESP board support and separate power for motors and controller. The Gerber should make both sides with a v score separating the 100mm*50mm broads. Fits on the cheapest cost size PCB from JLCPCB by PicoDev | http://tiny.cc/52g3vz
 
 **V4 Gloves PCB V1 CMM** - Board is small 76ishmm by 88ishmm, very cheap to make on most websites, supports esp-wroom-32 boards that are currently linked in the parts list by Aquapupper | https://github.com/Aquapupper2112/V4-PCB
+
+**LucidGloves Fae Mod (Prototype 5)** - Several PCBs for tidier wiring and fully custom control PCB with embedded ESP32-S3 chip and no need for a multiplexer, ready to order from PCB manufacturing services online, including mounts for all PCBs – https://github.com/codingcatgirl/lucidgloves-fae-mod
 
 ***
 
