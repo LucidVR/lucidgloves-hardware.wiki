@@ -72,7 +72,7 @@ Feel free to add your own firmware to this list below according to this format:
 
 **Proto 4 PCB** - Through Hole soldered with ESP board support and separate power for motors and controller. The Gerber should make both sides with a v score separating the 100mm*50mm broads. Fits on the cheapest cost size PCB from JLCPCB by PicoDev | http://tiny.cc/52g3vz
 
-**V4 Gloves PCB V1 CMM** - Board is small 76ishmm by 88ishmm, very cheap to make on most websites, supports esp-wroom-32 boards that are currently linked in the parts list by Aquapupper | https://github.com/Aquapupper2112/V4-PCB
+**V4 Gloves PCB V1 CMM** - Board is small 76ishmm by 88ishmm, very cheap to make on most websites, supports esp-wroom-32 boards that are currently linked in the parts list. Very easy to solder and uses through holes for all connections. Tested and working. Note - will need to bend pins of esp32 due to an error in the column of the esp32 footprints. Will be updated to v2 soon. by Aquapupper | https://github.com/Aquapupper2112/V4-PCB
 
 **LucidGloves Fae Mod (Prototype 5)** - Several PCBs for tidier wiring and fully custom control PCB with embedded ESP32-S3 chip and no need for a multiplexer, ready to order from PCB manufacturing services online, including mounts for all PCBs – https://github.com/codingcatgirl/lucidgloves-fae-mod
 
