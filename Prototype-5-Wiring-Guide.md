@@ -1,5 +1,7 @@
 This is a living document, it will be extended over time.
 
+_**### Warning: Pay careful Attention to the HALLS WIRING. They can burn out(DESTROY) your ESP32 chip, if they short the legs together, or you run reverse current through them. Both of these events will run too much power through your chip and literally burn it out(It will be hot to the touch)!!!**_
+
 Wiring prototype 5 is very similar to prototype 4, except that now there are 15 sensors (10 if just flex) instead of only 5 potentiometers. The sensors can be wired exactly the same way as the potentiometers, but since there are so many of them, it will use a lot more analog inputs. Because of this, if you are doing splay and want to have a joystick, you will probably have to use a multiplexer.  
 
 This is what the wiring diagram for that will look like.
