@@ -69,7 +69,7 @@ Feel free to add your own designs to this list below according to this format:
 
 Feel free to add your own firmware to this list below according to this format:   
 `**<PCB Design Name>** - <What makes it unique (e.x. through hole or SMT, etc)> by <Username> | <Link to files>`
-![Proto 4 PCB Front](https://imgur.com/e6F9Qay)
+![Proto 4 PCB Front](https://imgur.com/e6F9Qay.jpg)
 **Proto 4 PCB** - Through Hole soldered with ESP board support and separate power for motors and controller. The Gerber should make both sides with a v score separating the 100mm*50mm broads. Fits on the cheapest cost size PCB from JLCPCB by PicoDev | http://tiny.cc/52g3vz
 
 **V4 Gloves PCB V1 CMM** - Board is small 76ishmm by 88ishmm, very cheap to make on most websites, supports esp-wroom-32 boards that are currently linked in the parts list. Very easy to solder and uses through holes for all connections. Tested and working. Note - will need to bend pins of esp32 due to an error in the column of the esp32 footprints. Will be updated to v2 soon. by Aquapupper | https://github.com/Aquapupper2112/V4-PCB
