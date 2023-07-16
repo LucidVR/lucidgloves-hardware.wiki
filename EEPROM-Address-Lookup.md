@@ -4,8 +4,8 @@ _Note: The ESP32 doesn't actually have EEPROM, so the EEPROM library emulates it
 
 | Address | Description                                             |
 |---------|---------------------------------------------------------|
-| 0x00.0     | Calibration state of gloves (0 or 1)                    |
-| 0x00.1     | Intermediate calibration status (0 or 1)                |
+| 0x00.0     | Clamping saved limits (0 or 1)                    |
+| 0x00.1     | Saved intermediate values (0 or 1)                |
 | 0x00.2 - 0x00.7 | Reserved                                             |
 | 0x01 - 0x04   | Max travel of thumb (4-byte integer)                    |
 | 0x05 - 0x08   | Max travel of index finger (4-byte integer)             |
