@@ -43,7 +43,9 @@ Feel free to add your own designs to this list below according to this format:
 ***
 
 
-* **VIVE MOUNT FOR LUCIDVR GLOVES** - A fully 3D printed mount for using the HTC Vive wands with the V4 Rigid Mount, by [prettymuchnow](https://www.thingiverse.com/prettymuchnow/) | [Thingiverse](https://www.thingiverse.com/thing:4965208)
+* **Vive controller Mount** - A fully 3D printed mount for using the HTC Vive wands with the V4 Rigid Mount, by [prettymuchnow](https://www.thingiverse.com/prettymuchnow/) | [Thingiverse](https://www.thingiverse.com/thing:4965208)
+
+* **Index Controller Mount** - Mount for valve index controllers on glove, by [rogerhippo](https://www.thingiverse.com/rogerhippo/) | [Thingiverse](https://www.thingiverse.com/thing:5462526)
 
 * **LucidVR Joystick Holder** - A holder for a joystick and two button, designed to be used by the thumb, by [TooSmoo](https://www.thingiverse.com/TooSmoo) | [Thingiverse](https://www.thingiverse.com/thing:5206320)
 
