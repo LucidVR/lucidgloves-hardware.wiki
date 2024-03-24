@@ -26,4 +26,4 @@ The buttons are in pullup configuration. If you need different pin numbers, no p
 
 ## Prototype 4 wiring diagram (ESP32 Version)
 This method uses two powerbanks or a powerbank with two outputs.
-![Prototype 4 ESP32 Wiring Diagram](https://media.discordapp.net/attachments/784992216707760128/884805008917401661/unknown.png?width=1188&height=660)
+![Prototype 4 ESP32 Wiring Diagram](https://i.imgur.com/jfhHQLO.png)
