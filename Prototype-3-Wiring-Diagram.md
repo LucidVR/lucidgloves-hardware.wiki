@@ -21,4 +21,4 @@ The buttons are in pullup configuration.
 If you need different pin numbers, no problem, just change them in the firmware (`lucidgloves-firmware.ino`).
 
 This diagram shows how to wire the potentiometers to a Nano. (The breadboard is just for demonstration)
-![Wiring Diagram](https://cdn.discordapp.com/attachments/784833028379770930/821538168984698880/unknown.png)
+![Wiring Diagram](https://i.imgur.com/YSKwxci.png)
