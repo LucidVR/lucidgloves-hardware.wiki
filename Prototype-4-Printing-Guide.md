@@ -4,15 +4,15 @@ These instructions should apply to almost any FDM printer.
 
 Before printing, take a moment to look at the different potentiometers and mounting systems supported.
 
-![Green Pots vs WL Pots](https://cdn.discordapp.com/attachments/785135646082990120/875850313578459176/unknown.png)  
+![Green Pots vs WL Pots](https://i.imgur.com/pmUY2TZ.png)  
 Both green potentiometers and WL potentiometers are supported. Since they are different sizes, different Tensioner and PotHolder parts are needed.
 
 The mounting system used is also a factor in what PotHolder is used. There are two options for mounting:  
 * Rigid Mount, which adds a new 3d printed, slide mounting system **(Recommended)**
 * Legacy Mounting, which uses elastic bands like prototype 3 
 
-![Rigid Mount](https://cdn.discordapp.com/attachments/785135646082990120/875859787257102417/unknown.png)
-![Elastic Mounts](https://cdn.discordapp.com/attachments/785135646082990120/875864994686844998/unknown.png)
+![Rigid Mount](https://i.imgur.com/3kj1KEr.png)
+![Elastic Mounts](https://i.imgur.com/ttNFFPe.png)
 
 ## Printed Parts List
 STL files for 3D printing are located in the [hardware folder](https://github.com/LucidVR/lucidgloves/tree/main/hardware). 
@@ -48,11 +48,11 @@ Recommended printer settings:
 
 Disclaimer: You WILL need to print multiple sizes of the EndCap to fit the size of your fingers. Resize these in your slicer. Alternatively, you could print them in TPU for more flexible sizing. I recommend resizing the EndCaps non-uniformly to squish them down to fit the oval shape of your fingers, this way they don't rotate around.
 
-![Different sized end caps](https://cdn.discordapp.com/attachments/822593475396632587/823344405712601149/unknown.png)
+![Different sized end caps](https://i.imgur.com/kOyO1aq.png)
 
 All parts for prototype 4 are designed to be printed flat. Print them in the following orientations for the best finish:  
 
-![Recommended orientations](https://cdn.discordapp.com/attachments/785135646082990120/875867269270495252/unknown.png)  
+![Recommended orientations](https://i.imgur.com/gvOMFlI.png)  
 
 If your bed is big and level enough, you may be able to print all the parts at once, but feel free to print them individually as well, you may get higher yield printing individually.  
-![All parts at once](https://cdn.discordapp.com/attachments/785135646082990120/875878026062204928/unknown.png)
+![All parts at once](https://i.imgur.com/QeRpKxI.png)
