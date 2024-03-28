@@ -63,7 +63,7 @@ Feel free to add your own designs to this list below according to this format:
 
 <!-- Add Your Designs here !-->
 
-***
+* **Smaller Slide Mount** - For people who have small hands, by [mattman](https://github.com/mattsprojects123) | (https://www.printables.com/model/823879-lucidgloves-smaller-hand-mount)
 
 # PCB Designs
 
