@@ -88,6 +88,10 @@ Feel free to add your own firmware to this list below according to this format:
 
 **LucidGloves Fae Mod (Prototype 5)** - Several PCBs for tidier wiring and fully custom control PCB with embedded ESP32-S3 chip and no need for a multiplexer, ready to order from PCB manufacturing services online, including mounts for all PCBs – https://github.com/codingcatgirl/lucidgloves-fae-mod
 
+**Gauntl33t Brushless Board**
+Simple PCB from controlling brushless motors from December 2022 which could be useful for a future brushless version of the Lucid Glove -
+https://github.com/Haptic-Solutions/Gauntl33tBackplaneSimple
+
 ***
 
 # Firmware
